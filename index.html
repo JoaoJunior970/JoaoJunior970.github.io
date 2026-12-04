@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>João Maúnze Júnior | Oceanografia Operacional &amp; Modelação Costeira</title>
+<meta name="description" content="Centro Virtual de Oceanografia Operacional - Gestão de Riscos Costeiros e Eventos Extremos em Moçambique.">
+<style>
+:root{
+  --navy:#0b2545;
+  --navy-2:#13315c;
+  --blue:#1d4e89;
+  --paper:#ffffff;
+  --mist:#eef1f5;
+  --line:#d5dbe3;
+  --ink:#1c2733;
+  --muted:#556270;
+  --font:Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--paper);line-height:1.65;font-size:1rem}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid #7fb0ea;outline-offset:2px}
+
+/* Navegação */
+.nav{position:sticky;top:0;z-index:10;background:var(--navy);border-bottom:1px solid var(--navy-2)}
+.nav ul{list-style:none;margin:0 auto;padding:0 1rem;max-width:1080px;display:flex;gap:.25rem;overflow-x:auto;white-space:nowrap}
+.nav a{display:block;padding:1rem .8rem;color:#cfdcec;text-decoration:none;font-size:.92rem}
+.nav a:hover{color:#fff;background:var(--navy-2)}
+
+/* Cabeçalho */
+.hero{position:relative;background:var(--navy);color:#fff;padding:5rem 1.25rem 5.5rem;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;opacity:.22;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='300' viewBox='0 0 600 300' fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Cpath d='M0 40 C100 10 200 70 300 40 S500 10 600 40'/%3E%3Cpath d='M0 90 C100 60 200 120 300 90 S500 60 600 90'/%3E%3Cpath d='M0 140 C100 110 200 170 300 140 S500 110 600 140'/%3E%3Cpath d='M0 190 C100 160 200 220 300 190 S500 160 600 190'/%3E%3Cpath d='M0 240 C100 210 200 270 300 240 S500 210 600 240'/%3E%3C/svg%3E");
+  background-size:600px 300px}
+.hero .wrap{position:relative}
+.hero h1{margin:0 0 1.25rem;font-size:clamp(2rem,5.5vw,3.4rem);line-height:1.12;font-weight:700;max-width:18ch;letter-spacing:-.01em}
+.hero p{margin:0;max-width:60ch;font-size:clamp(1.05rem,2.2vw,1.25rem);color:#d6e2f1}
+
+.wrap{max-width:1080px;margin:0 auto}
+section{padding:4rem 1.25rem}
+section:nth-of-type(even){background:var(--mist)}
+h2{margin:0 0 1.5rem;font-size:clamp(1.5rem,3.5vw,2rem);color:var(--navy);line-height:1.25}
+h3{margin:0 0 .5rem;font-size:1.05rem;color:var(--navy-2)}
+.prose{max-width:68ch}
+.prose p{margin:0 0 1rem}
+
+/* Sobre */
+.about{display:grid;gap:2rem;grid-template-columns:1fr}
+.panel{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--blue);padding:1.5rem}
+section:nth-of-type(even) .panel{background:var(--paper)}
+
+/* Botão */
+.btn{display:inline-block;margin-top:.5rem;padding:.85rem 1.5rem;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;border-radius:4px;border:2px solid var(--navy)}
+.btn:hover{background:var(--blue);border-color:var(--blue)}
+
+/* Plataformas */
+.fleet{list-style:none;margin:1.5rem 0 1.5rem;padding:0;display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.fleet li{background:var(--paper);border:1px solid var(--line);padding:1rem;text-align:center;color:var(--muted);font-size:.9rem}
+.fleet strong{display:block;font-size:2rem;color:var(--navy);line-height:1.1}
+
+/* Imagens reservadas */
+.image-placeholder{margin-top:1.75rem;min-height:240px;display:flex;align-items:center;justify-content:center;text-align:center;padding:1.5rem;border:2px dashed #8a99ad;background:var(--paper);color:var(--muted);font-size:.95rem}
+section:nth-of-type(even) .image-placeholder{background:#f9fafc}
+
+/* Risco */
+.risk{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.risk .panel p{margin:0}
+
+/* Parecer */
+.bulletin{background:var(--paper);border:1px solid var(--line);border-top:6px solid #d9822b}
+.bulletin dl{margin:0}
+.bulletin .row{display:grid;gap:.25rem 1.5rem;grid-template-columns:1fr;padding:1.1rem 1.5rem;border-bottom:1px solid var(--line)}
+.bulletin .row:last-child{border-bottom:0}
+.bulletin dt{font-weight:700;color:var(--navy)}
+.bulletin dd{margin:0}
+
+/* Rodapé */
+footer{background:var(--navy);color:#cfdcec;padding:2.5rem 1.25rem}
+footer a{color:#fff}
+footer p{margin:.25rem 0}
+
+@media (min-width:760px){
+  .about{grid-template-columns:3fr 2fr}
+  .bulletin .row{grid-template-columns:200px 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Navegação principal">
+  <ul>
+    <li><a href="#inicio">Início</a></li>
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#observacao">Observação</a></li>
+    <li><a href="#analise-1">Conectividade</a></li>
+    <li><a href="#analise-2">Ondas de tempestade</a></li>
+    <li><a href="#risco">Risco</a></li>
+    <li><a href="#parecer">Parecer</a></li>
+    <li><a href="#limitacoes">Limitações</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="wrap">
+    <h1>João Maúnze Júnior | Oceanografia Operacional &amp; Modelação Costeira</h1>
+    <p>Sistema Virtual de Oceanografia Operacional para apoio à decisão em eventos extremos e gestão costeira em Moçambique. Mestrando em Ciências Marinhas Aplicadas (UEM).</p>
+  </div>
+</header>
+
+<main>
+<section id="sobre">
+  <div class="wrap about">
+    <div>
+      <h2>Sobre mim e o sistema</h2>
+      <div class="prose">
+        <p>Oceanógrafo físico e investigador no projecto MECOWIO, com foco em modelação numérica (CROCO) e na conectividade de Áreas Marinhas Protegidas.</p>
+        <p>Este centro virtual integra dados observados e modelados para monitorizar o estado do oceano, avaliar riscos e emitir pareceres operacionais.</p>
+      </div>
+    </div>
+    <aside class="panel">
+      <h3>Centro Virtual de Oceanografia Operacional</h3>
+      <p>Gestão de Riscos Costeiros e Eventos Extremos em Moçambique.</p>
+      <p style="margin:0;color:var(--muted);font-size:.92rem">Disciplina de Oceanografia Operacional<br>Mestrado em Ciências Marinhas Aplicadas, UEM</p>
+    </aside>
+  </div>
+</section>
+
+<section id="observacao">
+  <div class="wrap">
+    <h2>Sistema de observação</h2>
+    <div class="prose">
+      <p>O sistema baseia-se numa rede conceptual de 10 plataformas híbridas (3 marégrafos, 2 boias ancoradas, 2 gliders, 2 drifters e 1 AUV), distribuídas estrategicamente entre Maputo, Beira, Nacala, Banco de Sofala e Pemba. Esta rede alimenta o sistema com dados em tempo real de ondas, correntes, temperatura e nível do mar.</p>
+    </div>
+    <ul class="fleet" aria-label="Composição da rede de observação">
+      <li><strong>3</strong>marégrafos</li>
+      <li><strong>2</strong>boias ancoradas</li>
+      <li><strong>2</strong>gliders</li>
+      <li><strong>2</strong>drifters</li>
+      <li><strong>1</strong>AUV</li>
+    </ul>
+    <a href="#" class="btn">Descarregar Documento Técnico da Rede (Word)</a>
+  </div>
+</section>
+
+<section id="analise-1">
+  <div class="wrap">
+    <h2>Dinâmica de Mesoescala e Conectividade no Canal de Moçambique</h2>
+    <div class="prose">
+      <p>Utilizando o modelo CROCO e rastreamento lagrangiano (Ichthyop), analisou-se a dispersão de partículas entre as AMPs (Quirimbas, PSEPA, Bazaruto) e ilhas remotas. Os resultados revelam uma assimetria espacial: Quirimbas é o principal 'hub' exportador para a Ilha de Juan de Nova (4,91%), enquanto a PSEPA apresenta elevada retenção local (&lt;0,20% de conectividade). Este diagnóstico é vital para compreender os corredores ecológicos e os mecanismos de transporte induzidos por eddies e ventos (Monção de Nordeste vs. Ventos de Sudeste).</p>
+    </div>
+    <div class="image-placeholder">[INSERIR AQUI A FIGURA 4.2 OU 4.3 DA DISSERTAÇÃO - MATRIZES DE CONECTIVIDADE]</div>
+  </div>
+</section>
+
+<section id="analise-2">
+  <div class="wrap">
+    <h2>Modelação de Ondas de Tempestade e Risco Costeiro (Ciclones Idai e Kenneth)</h2>
+    <div class="prose">
+      <p>A análise da sobrelevação do nível do mar (storm surge) demonstrou que a severidade das inundações não depende apenas da intensidade do ciclone, mas da interacção não-linear com a maré e a geomorfologia. No ciclone Idai (Beira), o surge residual foi de +0,823 m (7,7 vezes superior ao de Kenneth em Pemba), explicado pelo stress de vento, amplificação na Baía de Sofala e coincidência com a preia-mar (Δt = -6,0 h). A maré astronómica foi dominante (~92% no Idai).</p>
+    </div>
+    <div class="image-placeholder">[INSERIR AQUI A FIGURA 4.4 OU 4.6 DO TCC - ANOMALIA DE ELEVAÇÃO DO NÍVEL DO MAR]</div>
+  </div>
+</section>
+
+<section id="risco">
+  <div class="wrap">
+    <h2>Avaliação de Risco e Incerteza</h2>
+    <div class="risk">
+      <div class="panel"><h3>O que pode acontecer</h3><p>Inundação costeira severa e erosão.</p></div>
+      <div class="panel"><h3>Quem é afectado</h3><p>Comunidades piscatórias, portos (Beira) e populações urbanas.</p></div>
+      <div class="panel"><h3>Probabilidade / Severidade</h3><p>Alta / Média.</p></div>
+      <div class="panel"><h3>Fontes de incerteza</h3><p>Trajectória do ciclone e resolução batimétrica.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="parecer">
+  <div class="wrap">
+    <h2>Parecer Operacional (Simulação)</h2>
+    <div class="bulletin">
+      <dl>
+        <div class="row"><dt>Situação Actual</dt><dd>Anomalia positiva de SST no Canal de Moçambique e proximidade de marés de sizígia.</dd></div>
+        <div class="row"><dt>Cenário Futuro</dt><dd>Se um sistema tropical se aproximar, a coincidência do pico de vento com a preia-mar poderá gerar um surge superior a 1,0 m.</dd></div>
+        <div class="row"><dt>Grau de Confiança</dt><dd>Médio-Alto para a maré (R² &gt; 0,85); Médio para o vento.</dd></div>
+        <div class="row"><dt>Recomendações</dt><dd>Activação do alerta laranja para a Protecção Civil na Beira; evacuação preventiva de zonas ribeirinhas; restrição de operações portuárias.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="limitacoes">
+  <div class="wrap">
+    <h2>Limitações do Sistema</h2>
+    <div class="prose">
+      <p><strong>Limitações dos dados:</strong> Batimetria global pode não capturar canais profundos.</p>
+      <p><strong>Limitações metodológicas:</strong> O modelo não captura processos de submesoescala. O parecer deve ser revisto de 6 em 6 horas ou se a trajectória do ciclone sofrer alterações.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="mailto:joao.domingos.junior@uem.ac.mz">joao.domingos.junior@uem.ac.mz</a> | <a href="#">LinkedIn</a> | Quelimane, Moçambique.</p>
+    <p>Trabalho desenvolvido no âmbito da disciplina de Oceanografia Operacional - Prof. Doutor Fialho Nehama (2026).</p>
+  </div>
+</footer>
+
+</body>
+</html>
